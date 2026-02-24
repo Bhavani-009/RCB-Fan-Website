@@ -1,0 +1,51 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+/* Header */
+header {
+    background-color: #d32f2f;
+    color: white;
+    padding: 20px;
+}
+
+/* Navigation */
+nav {
+    background-color: #111;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ff5252;
+}
+
+/* Hero Section */
+.hero {
+    padding: 60px 20px;
+    background: linear-gradient(to right, #d32f2f, black);
+    color: white;
+}
+
+/* Footer */
+footer {
+    background-color: #111;
+    color: white;
+    padding: 10px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+}
